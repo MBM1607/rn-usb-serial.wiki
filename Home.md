@@ -1,1 +1,5 @@
-Welcome to the rn-usb-serial wiki!
+- [Installtion](https://github.com/mbm1607/rn-usb-serial/wiki/Installation)  
+- [Auto Connection](https://github.com/mbm1607/rn-usb-serial/wiki/Auto-Connection)  
+- [Manual Connection](https://github.com/mbm1607/rn-usb-serial/wiki/Manual-Connection)  
+- [Methods](https://github.com/mbm1607/rn-usb-serial/wiki/Methods)  
+- [Error Descriptions](https://github.com/mbm1607/rn-usb-serial/wiki/Error-Descriptions)
